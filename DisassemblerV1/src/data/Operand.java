@@ -1,0 +1,1 @@
+package data; public interface Operand {} //Most important line of code in this entire behemoth
